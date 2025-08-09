@@ -1,0 +1,5 @@
+build/
+pattern*.ppm 
+venv
+__pycache__
+triangle_progress.gif
